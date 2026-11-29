@@ -1,113 +1,110 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Digihub Tech</title>
+    <title>About Me</title>
 </head>
 <body>
+
     <header>
-        <nav>
-            <a href="index.html">Home</a> |
-            <a href="about.html">About</a> |
-            <a href="pages/services.html">Services</a> |
-            <a href="projects.html">Projects</a> |
-            <a href="contact.html">Contact</a>
+        <h1>About Me</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="pages/services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <h1>About Us</h1>
-        <p>We are a passionate team of developers committed to clean, modern web standards.</p>
-        <p>We follow official guidelines from the <a href="https://mozilla.org" target="_blank" rel="noopener noreferrer">MDN HTML Documentation</a> to keep our code accessible.</p>
+        <section id="introduction">
+            <h2>Introduction</h2>
 
+            <img src="media/profile.png"
+                 alt="Portrait of me"
+                 width="300"
+                 height="300">
 
-    <h1>About Me</h1>
+            <p>Hello! My name is Joel. I am a learner and aspiring software developer interested in technology, engineering and building useful solutions.</p>
+        </section>
 
-    <!-- Profile image with meaningful alternative text -->
-    <section>
-        <h2>Who I Am</h2>
+        <section id="profile-images">
+            <h2>Nature and Visual Design</h2>
 
-        <img
-            src="media/profile.jpg"
-            alt="Portrait of me, a software developer interested in engineering and technology"
-            width="300"
-            height="300"
-        >
+            <p>Images can communicate different things. A photograph captures moments in the natural world, while decorative patterns add visual interest to a page.</p>
 
-        <p>
-            Hello! I am a developer passionate about technology,
-            programming and engineering. I enjoy learning new skills
-            and building projects that solve real-world problems.
-        </p>
-    </section>
+            <figure>
+                <img src="media/project-photo.jpg"
+                     alt="A group of horses galloping across a grassy field"
+                     width="500"
+                     height="300">
 
-    <!-- Decorative image -->
-    <section>
-        <h2>My Interests</h2>
+                <figcaption>
+                    A group of horses running freely across an open field.
+                </figcaption>
+            </figure>
 
-        <img
-            src="media/decorative-pattern.png"
-            alt=""
-            width="500"
-            height="150"
-        >
+            <h3>Decorative Pattern</h3>
 
-        <p>
-            My interests include software development, computational
-            engineering, science and continuous learning.
-        </p>
-    </section>
+            <img src="media/ecorative-pattern.png"
+                 alt=""
+                 width="500"
+                 height="300">
+        </section>
 
-    <!-- Figure and figcaption -->
-    <section>
-        <h2>My Projects</h2>
+        <section id="audio">
+            <h2>Audio</h2>
 
-        <figure>
-            <img
-                src="media/project-photo.jpg"
-                alt="A screenshot of one of my web development projects"
-                width="500"
-                height="300"
-            >
+            <p>Listen to the audio below.</p>
 
-            <figcaption>
-                One of my projects demonstrating my journey
-                in web development.
-            </figcaption>
-        </figure>
-    </section>
+            <audio controls>
+                <source src="media/profile-audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
 
-    <!-- Audio element -->
-    <section>
-        <h2>Audio Introduction</h2>
+        <section id="video">
+            <h2>Video</h2>
 
-        <p>Listen to my short audio introduction.</p>
+            <p>Watch the video below.</p>
 
-        <audio controls>
-            <source src="media/profile-audio.mp3" type="audio/mpeg">
+            <video controls width="500" height="300">
+                <source src="media/profile-video.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
 
-            Your browser does not support HTML audio.
-            Please use a browser that supports audio playback.
-        </audio>
-    </section>
+        <section id="links">
+            <h2>Useful Links</h2>
 
-    <!-- Video element -->
-    <section>
-        <h2>Video Introduction</h2>
+            <p>
+                Visit
+                <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs
+                </a>
+                to learn more about web development.
+            </p>
 
-        <p>Watch my short video introduction.</p>
+            <p>
+                You can contact me through
+                <a href="mailto:your-email@example.com">email</a>.
+            </p>
 
-        <video controls width="500" height="300">
-            <source src="media/profile-video.mp4" type="video/mp4">
+            <p>
+                <a href="#introduction">Return to the introduction</a>
+            </p>
+        </section>
+    </main>
 
-            Your browser does not support HTML video.
-            Please use a browser that supports video playback.
-        </video>
-    </section>
+    <footer>
+        <p>&copy; 2026 Joel. All rights reserved.</p>
+    </footer>
 
-</main>
-
-    
 </body>
 </html>
